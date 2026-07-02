@@ -4,7 +4,7 @@ Welcome to my Aviation Data & AI Consulting Portfolio.
 
 ## About Me
 
-My name is **Kayingo Moses**.
+My name is **Moses Kayingo**.
 
 I am an Aviation Data & AI Consultant passionate about helping airlines, airports, and civil aviation authorities make smarter decisions using data, analytics, automation, and artificial intelligence.
 
